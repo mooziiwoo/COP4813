@@ -1,0 +1,409 @@
+/* =========================
+   Full Page Background
+========================= */
+
+html {
+    min-height: 100%;
+
+    background: linear-gradient(
+        180deg,
+        #fffdf0,
+        #f3fef9,
+        #f8f3ff
+    );
+}
+
+body {
+    min-height: 100vh;
+
+    margin: 0;
+
+    font-family: "Trebuchet MS", Arial, sans-serif;
+
+    background: transparent;
+
+    color: #333;
+
+    text-align: center;
+}
+
+/* =========================
+   Main Layout
+========================= */
+
+main {
+    width: 95%;
+    max-width: 1400px;
+
+    margin: auto;
+
+    padding: 20px;
+}
+
+/* =========================
+   Start Screen
+========================= */
+
+#startScreen {
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    min-height: 65vh;
+
+    max-width: 700px;
+
+    margin: 40px auto;
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,.1);
+}
+
+#startScreen h1 {
+    margin-top: 0;
+}
+
+#startScreen p {
+
+    max-width: 550px;
+
+    line-height: 1.6;
+}
+
+#startBtn,
+#playAgainBtn {
+
+    background: #d8c3ff;
+
+    border: none;
+
+    padding: 12px 24px;
+
+    border-radius: 12px;
+
+    font-size: 1rem;
+
+    cursor: pointer;
+
+    transition: .2s;
+}
+
+#startBtn:hover,
+#playAgainBtn:hover {
+
+    background: #c4a8ff;
+}
+
+/* =========================
+   Main Game Layout
+========================= */
+
+#playArea {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    gap: 30px;
+
+    margin-bottom: 25px;
+}
+
+/* =========================
+   Character Panel
+========================= */
+
+#characterPanel {
+
+    flex: 1;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: flex-start;
+}
+
+#girlImage {
+
+    width: 100%;
+
+    max-width: 425px;
+
+    height: auto;
+}
+
+/* =========================
+   Note Panel
+========================= */
+
+#notePanel {
+
+    flex: 1;
+
+    display: flex;
+
+    justify-content: center;
+}
+
+#groceryNote {
+
+    background: #fffef4;
+
+    width: 320px;
+
+    padding: 25px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,.12);
+
+    transform: rotate(-2deg);
+}
+
+#koreanWord {
+
+    font-size: 3rem;
+
+    font-weight: bold;
+
+    margin: 20px 0;
+
+    color: #65508a;
+
+    transform: rotate(-3deg);
+}
+
+/* =========================
+   HUD Panel
+========================= */
+
+#hudPanel {
+
+    width: 220px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+.hudCard {
+
+    background: white;
+
+    padding: 18px;
+
+    border-radius: 16px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,.08);
+}
+
+.hudCard h3 {
+    margin-top: 0;
+}
+
+#score {
+
+    font-size: 2rem;
+
+    font-weight: bold;
+}
+
+#progress {
+
+    font-size: 1.4rem;
+}
+
+#cartItems {
+
+    font-size: 2rem;
+
+    min-height: 40px;
+}
+
+/* =========================
+   Dialogue Area
+========================= */
+
+#dialogueArea {
+
+    margin-bottom: 25px;
+}
+
+#speechBubble {
+
+    max-width: 600px;
+
+    margin: 0 auto;
+
+    background: white;
+
+    padding: 15px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,.08);
+}
+
+#characterMood {
+
+    margin: 0;
+
+    font-size: 1.1rem;
+
+    font-weight: bold;
+}
+
+/* =========================
+   Answer Section
+========================= */
+
+#answerSection {
+
+    margin-top: 20px;
+}
+
+#answerButtons {
+
+    max-width: 700px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 15px;
+}
+
+.answerBtn {
+
+    background-color: #e6d9ff;
+
+    border: none;
+
+    border-radius: 14px;
+
+    padding: 15px;
+
+    font-size: 1.1rem;
+
+    cursor: pointer;
+
+    transition: .2s;
+}
+
+.answerBtn:hover {
+
+    background-color: #cfbbff;
+
+    transform: translateY(-2px);
+}
+
+.answerBtn:disabled {
+
+    opacity: .7;
+
+    cursor: not-allowed;
+}
+
+/* =========================
+   Feedback
+========================= */
+
+#feedbackSection {
+
+    margin-top: 25px;
+}
+
+#feedback {
+
+    font-size: 1.2rem;
+
+    font-weight: bold;
+}
+
+/* =========================
+   End Screen
+========================= */
+
+#endScreen {
+
+    max-width: 700px;
+
+    margin: 40px auto;
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,.1);
+}
+
+#finalCart {
+
+    font-size: 2rem;
+
+    margin: 20px 0;
+}
+
+/* =========================
+   Mobile Layout
+========================= */
+
+@media (max-width: 1000px) {
+
+    #playArea {
+
+        flex-direction: column;
+
+        align-items: center;
+    }
+
+    #hudPanel {
+
+        width: 100%;
+
+        max-width: 500px;
+
+        flex-direction: row;
+
+        justify-content: center;
+
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 700px) {
+
+    #answerButtons {
+
+        grid-template-columns: 1fr;
+    }
+
+    #girlImage {
+
+        max-width: 300px;
+    }
+
+    #groceryNote {
+
+        width: 280px;
+    }
+}

@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description"
+      content="An educational game where players help Halmoni's granddaughter identify Korean grocery items and collect ingredients for dinner.">
+
+<meta name="author"
+      content="Samantha Miller">
+
+<meta name="keywords"
+      content="COP4813, educational game, Korean vocabulary, HTML, JavaScript, web development">
+
+    <title>Halmoni's Grocery List</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="assignment13.css">
+
+    <script src="assignment13.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+
+        <nav class="main-menu">
+
+            <ul class="menu-root">
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li class="menu-section">
+
+                    My Assignments
+
+                    <ul class="submenu">
+
+                        <li><a href="assignment1.html">Assignment 1</a></li>
+                        <li><a href="assignment2.html">Assignment 2</a></li>
+                        <li><a href="assignment3.html">Assignment 3</a></li>
+                        <li><a href="assignment4.html">Assignment 4</a></li>
+                        <li><a href="assignment5.html">Assignment 5</a></li>
+                        <li><a href="assignment6.html">Assignment 6</a></li>
+                        <li><a href="assignment7.html">Assignment 7</a></li>
+                        <li><a href="assignment8.html">Assignment 8</a></li>
+                        <li><a href="lighthouse.html">Assignment 10</a></li>
+                        <li><a href="assignment12.html">Assignment 12</a></li>
+
+                        <li>
+                            <a href="assignment13.html" class="active">
+                                Assignment 13
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </li>
+
+                <li class="menu-section">
+
+                    My Classes
+
+                    <ul class="submenu">
+
+                        <li><a href="class1.html">COP4813</a></li>
+                        <li><a href="class2.html">COP4708</a></li>
+
+                    </ul>
+
+                </li>
+
+                <li class="menu-section">
+
+                    Favorites
+
+                    <ul class="submenu">
+
+                        <li>
+                            <a href="https://www.youtube.com/watch?v=7C2z4GqqS5E"
+                               target="_blank">
+                                Favorite Song
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://genshin.hoyoverse.com/en/"
+                               target="_blank">
+                                Favorite Game
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- START SCREEN -->
+
+        <section id="startScreen">
+
+            <h1>🌸 Halmoni's Grocery List 🛒</h1>
+
+            <p>
+                Halmoni is preparing dinner tonight and needs your help.
+            </p>
+
+            <p>
+                Her grocery list is written in Korean, but her granddaughter
+                only knows a little Korean.
+            </p>
+
+            <p>
+                Help identify the ingredients and fill the shopping cart.
+            </p>
+
+            <button id="startBtn">
+                Start Shopping
+            </button>
+
+        </section>
+
+        <!-- GAME SCREEN -->
+
+        <section id="gameScreen">
+
+            <section id="playArea">
+
+                <!-- Character -->
+
+                <section id="characterPanel">
+
+                    <img
+                        id="girlImage"
+                        src="images/girl-thinking.png"
+                        alt="Granddaughter reading Halmoni's grocery list">
+
+                </section>
+
+                <!-- Grocery Note -->
+
+                <section id="notePanel">
+
+                    <div id="groceryNote">
+
+                        <h2>📝 Halmoni's Note</h2>
+
+                        <p>Dear Sweetie,</p>
+
+                        <p>Could you pick up:</p>
+
+                        <div id="koreanWord">
+                            우유
+                        </div>
+
+                        <p>Thank you!</p>
+
+                        <p>💜 Halmoni</p>
+
+                    </div>
+
+                </section>
+
+                <!-- HUD -->
+
+                <section id="hudPanel">
+
+                    <div class="hudCard">
+
+                        <h3>⭐ Points Earned</h3>
+
+                        <p id="score">
+                            0
+                        </p>
+
+                    </div>
+
+                    <div class="hudCard">
+
+                        <h3>🛒 Progress</h3>
+
+                        <p id="progress">
+                            0/10
+                        </p>
+
+                    </div>
+
+                    <div class="hudCard">
+
+                        <h3>🧺 Cart</h3>
+
+                        <div id="cartItems"></div>
+
+                    </div>
+
+                </section>
+
+            </section>
+
+            <!-- Dialogue -->
+
+            <section id="dialogueArea">
+
+                <div id="speechBubble">
+
+                    <p id="characterMood">
+                        Hmm... what does this say?
+                    </p>
+
+                </div>
+
+            </section>
+
+            <!-- Answers -->
+
+            <section id="answerSection">
+
+                <h2>
+                    What ingredient is Halmoni asking for?
+                </h2>
+
+                <div id="answerButtons">
+
+                    <!-- Generated by JavaScript -->
+
+                </div>
+
+            </section>
+
+            <!-- Feedback -->
+
+            <section id="feedbackSection">
+
+                <p id="feedback">
+                    Select an answer to begin!
+                </p>
+
+            </section>
+
+        </section>
+
+        <!-- END SCREEN -->
+
+        <section id="endScreen">
+
+            <h2>🎉 Shopping Complete! 🎉</h2>
+
+            <p>
+                Let's see how many ingredients you found for Halmoni!
+            </p>
+
+            <h3>
+
+                Items Found:
+
+                <span id="finalScore">
+                    0/10
+                </span>
+
+            </h3>
+
+            <p id="endMessage">
+
+            </p>
+
+            <div id="finalCart">
+
+            </div>
+
+            <button id="playAgainBtn">
+                Shop Again
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            Samantha Miller | COP4813 Educational Game Prototype
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
