@@ -407,3 +407,100 @@ main {
         width: 280px;
     }
 }
+
+#eommaNote {
+    position: relative;
+
+    max-width: 500px;
+    margin: 25px auto;
+
+    background: #fffbe8;
+
+    border: 2px solid #f2d580;
+
+    border-radius: 8px;
+
+    padding: 25px;
+
+    transform: rotate(-1deg);
+
+    box-shadow: 4px 4px 12px rgba(0,0,0,0.15);
+
+    text-align: left;
+}
+
+#eommaNote h2 {
+    text-align: center;
+    margin-top: 0;
+}
+
+#eommaNote ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+#eommaNote li {
+    padding: 4px 0;
+}
+
+.signature {
+    text-align: right;
+    font-style: italic;
+    margin-top: 15px;
+}
+
+.tape {
+    position: absolute;
+
+    width: 120px;
+    height: 30px;
+
+    background: rgba(255,255,255,0.7);
+
+    top: -12px;
+    left: 50%;
+
+    transform:
+        translateX(-50%)
+        rotate(-3deg);
+
+    border-radius: 4px;
+}
+
+#hintBox {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+#hintLabel {
+    cursor: help;
+    font-weight: bold;
+    color: #7a42d1;
+}
+
+#hintText {
+    visibility: hidden;
+
+    position: absolute;
+    top: 30px;
+    left: 0;
+
+    width: 240px;
+
+    background: #fff8dc;
+
+    border: 2px solid #ffd6e8;
+
+    border-radius: 12px;
+
+    padding: 10px;
+
+    box-shadow: 0 2px 8px rgba(0,0,0,.15);
+
+    z-index: 10;
+}
+
+#hintBox:hover #hintText {
+    visibility: visible;
+}

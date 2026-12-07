@@ -3,16 +3,76 @@
 // =========================
 
 const groceries = [
-    { korean: "우유", english: "Milk", emoji: "🥛" },
-    { korean: "사과", english: "Apple", emoji: "🍎" },
-    { korean: "물", english: "Water", emoji: "💧" },
-    { korean: "빵", english: "Bread", emoji: "🍞" },
-    { korean: "당근", english: "Carrot", emoji: "🥕" },
-    { korean: "계란", english: "Eggs", emoji: "🥚" },
-    { korean: "바나나", english: "Banana", emoji: "🍌" },
-    { korean: "쌀", english: "Rice", emoji: "🍚" },
-    { korean: "치즈", english: "Cheese", emoji: "🧀" },
-    { korean: "닭고기", english: "Chicken", emoji: "🍗" }
+    {
+        korean: "우유",
+        pronunciation: "oo-yoo",
+        english: "Milk",
+        emoji: "🥛",
+        hint: "You'll usually find this in the dairy aisle."
+    },
+    {
+        korean: "사과",
+        pronunciation: "sah-gwah",
+        english: "Apple",
+        emoji: "🍎",
+        hint: "This fruit grows on trees."
+    },
+    {
+        korean: "물",
+        pronunciation: "mool",
+        english: "Water",
+        emoji: "💧",
+        hint: "You drink this every day."
+    },
+    {
+        korean: "빵",
+        pronunciation: "bbahng",
+        english: "Bread",
+        emoji: "🍞",
+        hint: "Many sandwiches start with this."
+    },
+    {
+        korean: "당근",
+        pronunciation: "dahng-geun",
+        english: "Carrot",
+        emoji: "🥕",
+        hint: "A crunchy orange vegetable."
+    },
+    {
+        korean: "계란",
+        pronunciation: "gyeh-rahn",
+        english: "Eggs",
+        emoji: "🥚",
+        hint: "Many people eat these for breakfast."
+    },
+    {
+        korean: "바나나",
+        pronunciation: "bah-nah-nah",
+        english: "Banana",
+        emoji: "🍌",
+        hint: "A long yellow fruit."
+    },
+    {
+        korean: "쌀",
+        pronunciation: "ssahl",
+        english: "Rice",
+        emoji: "🍚",
+        hint: "A staple food often served in a bowl."
+    },
+    {
+        korean: "치즈",
+        pronunciation: "chee-jeu",
+        english: "Cheese",
+        emoji: "🧀",
+        hint: "Often melted on pizza."
+    },
+    {
+        korean: "닭고기",
+        pronunciation: "dahk-go-gee",
+        english: "Chicken",
+        emoji: "🍗",
+        hint: "A common protein used in many dinners."
+    }
 ];
 
 // =========================
@@ -96,6 +156,15 @@ function startGame() {
 function displayQuestion() {
 
     const currentItem = groceries[currentQuestion];
+
+   const hintText =
+    document.getElementById("hintText");
+
+hintText.innerHTML = `
+    <strong>${currentItem.korean}</strong><br>
+    "${currentItem.pronunciation}"<br><br>
+    ${currentItem.hint}
+`;
 
     koreanWord.textContent = currentItem.korean;
 
